@@ -32,7 +32,11 @@ jobs:
 
   publish:
     needs: test
-    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    # Opt-in: enable once an npm trusted publisher points at this workflow, so
+    # tagging never produces a red release job. Set it with
+    #   gh variable set TRUSTED_PUBLISHING --body true
+    # or Settings → Secrets and variables → Actions → Variables.
+    if: vars.TRUSTED_PUBLISHING == 'true' && (startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     environment:
       name: npm
