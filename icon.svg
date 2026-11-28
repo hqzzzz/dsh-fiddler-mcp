@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <mask id="fiddlerMcpLensCut" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+      <rect x="0" y="0" width="36" height="36" fill="#ffffff"/>
+      <circle cx="22.5" cy="14.5" r="7.4" fill="#000000"/>
+    </mask>
+  </defs>
+  <g mask="url(#fiddlerMcpLensCut)">
+    <rect x="4" y="7" width="22" height="2.8" rx="1.4" fill="#6b7f95"/>
+    <rect x="4" y="13.2" width="17" height="2.8" rx="1.4" fill="#c9873f"/>
+    <rect x="4" y="19.4" width="12" height="2.8" rx="1.4" fill="#6b7f95"/>
+    <rect x="4" y="25.6" width="9" height="2.8" rx="1.4" fill="#6b7f95"/>
+  </g>
+  <circle cx="22.5" cy="14.5" r="7.4" fill="none" stroke="#5b8fc7" stroke-width="2.4"/>
+  <path d="M27.9 20 L31.6 23.7" fill="none" stroke="#5b8fc7" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

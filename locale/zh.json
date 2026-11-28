@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Fiddler SAZ 流量分析",
+    "description": "为分析 Telerik Fiddler 的 .saz 会话归档提供七个 MCP 工具：open_archive、list_sessions、get_session、filter_sessions、session_stats、slow_requests、security_scan。先在 Fiddler 中导出 .saz 文件，然后让智能体按文件路径打开。可按域名、方法、状态码、URL 关键字或正则、请求/响应正文关键字、大小与耗时筛选会话，可按总耗时排序，也可扫描明文凭证、URL 与正文中的密钥、Cookie 属性缺失、敏感文件与个人信息。归档在本地解析，不会上传任何数据；列表与统计输出会遮蔽敏感查询参数取值，get_session 则按设计返回完整 URL 与解码后的正文。工具以 mcp__fiddler__<name> 注册；停用本插件即移除这些工具。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

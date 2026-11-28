@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <mask id="fiddlerPreviewLensCut" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="300">
+      <rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+      <circle cx="452" cy="150" r="96" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- session list: status chip, url bar, size, duration bar -->
+  <g mask="url(#fiddlerPreviewLensCut)">
+    <g>
+      <rect x="40" y="46" width="14" height="14" rx="4" fill="#5f9e76"/>
+      <rect x="64" y="50" width="196" height="7" rx="3.5" fill="#7d8fa3"/>
+      <rect x="288" y="50" width="34" height="7" rx="3.5" fill="#93a2b1"/>
+      <rect x="332" y="50" width="62" height="7" rx="3.5" fill="#6b7f95"/>
+    </g>
+    <g>
+      <rect x="40" y="76" width="14" height="14" rx="4" fill="#5f9e76"/>
+      <rect x="64" y="80" width="150" height="7" rx="3.5" fill="#7d8fa3"/>
+      <rect x="288" y="80" width="20" height="7" rx="3.5" fill="#93a2b1"/>
+      <rect x="332" y="80" width="28" height="7" rx="3.5" fill="#6b7f95"/>
+    </g>
+    <g>
+      <rect x="40" y="106" width="14" height="14" rx="4" fill="#c9873f"/>
+      <rect x="64" y="110" width="212" height="7" rx="3.5" fill="#7d8fa3"/>
+      <rect x="288" y="110" width="46" height="7" rx="3.5" fill="#93a2b1"/>
+      <rect x="332" y="110" width="118" height="7" rx="3.5" fill="#c9873f"/>
+    </g>
+    <g>
+      <rect x="40" y="136" width="14" height="14" rx="4" fill="#5f9e76"/>
+      <rect x="64" y="140" width="126" height="7" rx="3.5" fill="#7d8fa3"/>
+      <rect x="288" y="140" width="12" height="7" rx="3.5" fill="#93a2b1"/>
+      <rect x="332" y="140" width="22" height="7" rx="3.5" fill="#6b7f95"/>
+    </g>
+    <g>
+      <rect x="40" y="166" width="14" height="14" rx="4" fill="#b5636a"/>
+      <rect x="64" y="170" width="174" height="7" rx="3.5" fill="#7d8fa3"/>
+      <rect x="288" y="170" width="28" height="7" rx="3.5" fill="#93a2b1"/>
+      <rect x="332" y="170" width="40" height="7" rx="3.5" fill="#6b7f95"/>
+    </g>
+    <g>
+      <rect x="40" y="196" width="14" height="14" rx="4" fill="#5f9e76"/>
+      <rect x="64" y="200" width="188" height="7" rx="3.5" fill="#7d8fa3"/>
+      <rect x="288" y="200" width="9" height="7" rx="3.5" fill="#93a2b1"/>
+      <rect x="332" y="200" width="18" height="7" rx="3.5" fill="#6b7f95"/>
+    </g>
+    <g>
+      <rect x="40" y="226" width="14" height="14" rx="4" fill="#808f9e"/>
+      <rect x="64" y="230" width="142" height="7" rx="3.5" fill="#7d8fa3"/>
+      <rect x="332" y="230" width="54" height="7" rx="3.5" fill="#6b7f95"/>
+    </g>
+  </g>
+
+  <!-- magnifier over the slow session -->
+  <circle cx="452" cy="150" r="96" fill="none" stroke="#5b8fc7" stroke-width="5"/>
+  <path d="M521 219 L576 274" fill="none" stroke="#5b8fc7" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- phase breakdown revealed inside the lens -->
+  <g>
+    <rect x="374" y="112" width="156" height="9" rx="4.5" fill="#7d8fa3"/>
+    <rect x="374" y="132" width="26" height="16" rx="4" fill="#5b8fc7"/>
+    <rect x="402" y="132" width="18" height="16" rx="4" fill="#6fa8a0"/>
+    <rect x="422" y="132" width="44" height="16" rx="4" fill="#c9a24f"/>
+    <rect x="468" y="132" width="50" height="16" rx="4" fill="#b5636a"/>
+    <rect x="374" y="156" width="112" height="7" rx="3.5" fill="#93a2b1"/>
+    <rect x="374" y="172" width="72" height="7" rx="3.5" fill="#93a2b1"/>
+    <rect x="374" y="188" width="132" height="7" rx="3.5" fill="#93a2b1"/>
+  </g>
+
+  <!-- legend: phase colours, no lettering -->
+  <g>
+    <rect x="112" y="262" width="12" height="12" rx="3" fill="#5b8fc7"/>
+    <rect x="188" y="262" width="12" height="12" rx="3" fill="#6fa8a0"/>
+    <rect x="264" y="262" width="12" height="12" rx="3" fill="#c9a24f"/>
+    <rect x="340" y="262" width="12" height="12" rx="3" fill="#b5636a"/>
+    <rect x="416" y="262" width="12" height="12" rx="3" fill="#7d8fa3"/>
+    <rect x="132" y="265" width="40" height="6" rx="3" fill="#8b9aa9"/>
+    <rect x="208" y="265" width="40" height="6" rx="3" fill="#8b9aa9"/>
+    <rect x="284" y="265" width="40" height="6" rx="3" fill="#8b9aa9"/>
+    <rect x="360" y="265" width="40" height="6" rx="3" fill="#8b9aa9"/>
+    <rect x="436" y="265" width="40" height="6" rx="3" fill="#8b9aa9"/>
+  </g>
+</svg>

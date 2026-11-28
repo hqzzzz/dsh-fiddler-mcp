@@ -1,0 +1,78 @@
+{
+  "name": "dsh-fiddler-mcp",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin and MCP server for analyzing Telerik Fiddler SAZ session archives",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "bin": {
+    "dsh-fiddler-mcp": "dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/server.js",
+    "./server": "./dist/server.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "dist",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "prepublishOnly": "npm run clean && npm run build && npm test",
+    "pretest": "npm run build",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "mcp",
+    "model-context-protocol",
+    "fiddler",
+    "saz",
+    "http",
+    "packet-analysis",
+    "security-scan"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hqzzzz/dsh-fiddler-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hqzzzz/dsh-fiddler-mcp/issues"
+  },
+  "homepage": "https://github.com/hqzzzz/dsh-fiddler-mcp#readme",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@xmldom/xmldom": "^0.9.12",
+    "yauzl": "^3.4.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/yauzl": "^3.4.0",
+    "fflate": "^0.8.3",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Fiddler SAZ analysis",
+    "description": "Adds seven MCP tools for analysing Telerik Fiddler .saz session archives: open_archive, list_sessions, get_session, filter_sessions, session_stats, slow_requests and security_scan. Export a .saz from Fiddler, then ask the agent to open it by file path. Sessions can be filtered by host, method, status, URL keyword or regular expression, request/response body keyword, size and duration; ranked by total time; and scanned for cleartext credentials, secrets in URLs and bodies, weak cookie flags, sensitive files and PII. Archives are parsed locally and nothing is uploaded; list and statistics output masks sensitive query-parameter values, while get_session returns the full URL and decoded bodies on purpose. Tools register as mcp__fiddler__<name>; disabling the plugin removes them.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,24 @@
+# Connects the bundled MCP server to this profile.
+#
+# The server runs from the copy the plugin manager installed into the profile,
+# on the Host's own Node runtime: `process.execPath` is Electron under Desktop
+# (which needs ELECTRON_RUN_AS_NODE to behave as plain Node) and the real node
+# binary under an npm install, where the variable is ignored.
+#
+# `cwd` is what makes `import('dsh-fiddler-mcp/server')` resolve: Node resolves
+# a bare specifier in `--eval` against the working directory, so pointing it at
+# the profile directory finds node_modules/dsh-fiddler-mcp.
+- insert:
+    - id: dsh-fiddler-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: fiddler
+        transport: stdio
+        command: !!js process.execPath
+        args:
+          - '-e'
+          - import('dsh-fiddler-mcp/server').then((m) => m.main())
+        cwd: !!js (process.env.DSH_PROFILE_DIR || process.cwd())
+        env:
+          ELECTRON_RUN_AS_NODE: '1'
+        failOnStartupError: true
