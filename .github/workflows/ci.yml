@@ -45,6 +45,8 @@ jobs:
           node-version: '22'
           registry-url: 'https://registry.npmjs.org'
       - run: npm ci
+      # Trusted publishing: npm uses the OIDC id-token above. Do NOT set
+      # NODE_AUTH_TOKEN here — an (even empty) auth token makes the npm CLI send
+      # a Bearer header instead of negotiating OIDC, and the publish then fails
+      # with 403 "granular access token with bypass 2fa enabled is required".
       - run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ''
